@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+- Prioritize frontend only unless told otherwise
+- Do make sure pages are linked and routed together
